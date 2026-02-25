@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "LED_SK")(type "KiCad")(uri "C:/Users/shine/OneDrive/Desktop/MYG/res/led/LED_SK.pretty")(options "")(descr ""))
+  (lib (name "res")(type "KiCad")(uri "C:/Users/shine/OneDrive/Desktop/MYG/res.pretty")(options "")(descr ""))
+)
